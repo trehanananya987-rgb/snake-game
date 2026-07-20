@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <h1>Snake Game</h1>
+
+        <div class="score-board">
+
+            <div class="score-box">
+                <p>Score</p>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="score-box">
+                <p>Best</p>
+                <h2 id="highScore">0</h2>
+            </div>
+
+        </div>
+
+        <canvas id="gameCanvas" width="500" height="500"></canvas>
+
+        <div class="controls">
+
+            <button id="restartBtn">
+                Restart Game
+            </button>
+
+        </div>
+        
+
+        <p class="instruction">
+            Use your keyboard Arrow Keys (↑ ↓ ← →) to control the snake.
+        </p>
+
+         <p class="credit">
+    <a href="https://portfolio-websitenetlify.netlify.app/" target="_blank" rel="noopener noreferrer">
+        Created with ❤️ by Ananya
+    </a>
+</p>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
